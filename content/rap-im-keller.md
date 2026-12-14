@@ -29,13 +29,11 @@ Also: das Mic ist offen – du auch?
 Illustration © Martin Funk
 
 ## nächste Termine - jeweils 20 Uhr
-> Freitag, 04.09.2026
-> 
-> Samstag, 17.10.2026
->
-> Freitag, 27.11.2026
->
 > Freitag, 18.12.2026
+>
+> Freitag, 5.3.2027
+>
+> Freitag, 2.4.2027
 
 ## Die Hosts
 
