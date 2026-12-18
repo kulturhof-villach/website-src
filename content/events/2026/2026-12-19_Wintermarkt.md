@@ -4,7 +4,7 @@ authors = ["kulturhof"]
 date = 2026-12-19T15:00:00
 publishdate = 2021-05-01
 time = "15:00"
-description = "Kunst | seltsame Dinge | schöne Geschenke | Buntmeisen"
+description = "Kunst | seltsame Dinge | schöne Geschenke | Buntmeisen - bei Regenwetter im weihnachtlich geschmückten Kulturhofkeller"
 featured = "/img/events/2026/2026-12-19_Wintermarkt.JPG"
 featuredVideo = ""
 featuredVimeo = ""
@@ -20,6 +20,8 @@ draft = false
 > Kunst | seltsame Dinge | schöne (last minute) Geschenke
 >
 > Rahmenprogramm: die Buntmeisen
+>
+> Bei Regenwetter schmücken wir einfach den Keller weihnachtlich und wandern mit Sack und Pack ins Trockene.
 > 
 > Anmeldung und Information: office@kulturhofvillach.at
 >
