@@ -11,14 +11,14 @@ featuredVimeo = ""
 linktitle = ""
 type = "event"
 tags = ["theater"]
-draft = true
+draft = false
 +++
 
 > Wahnsinnig schön!
 >
 > Komödie von Manfred Länger und Michael Tatzer
 > 
-> **EINTRITT FREI**
+> **Ticketinfos folgen demnächst**
 >
 > Kulturhof:villach, Lederergasse 15, 9500 Villach
 >
