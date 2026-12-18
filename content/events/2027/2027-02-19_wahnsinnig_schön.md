@@ -1,7 +1,7 @@
 +++
 title = "Wahnsinnig schön"
 authors = ["kulturhofkeller"]
-date = 2026-11-28T19:00:00
+date = 2027-12-19T19:00:00
 publishdate = 2021-05-01
 time = "19:00"
 description = "Komödie von Manfred Länger und Michael Tatzer"
@@ -22,7 +22,7 @@ draft = false
 >
 > Kulturhof:villach, Lederergasse 15, 9500 Villach
 >
-> 19 Uhr
+> Termine: 19.2.2027 | 19 Uhr & 20.2.2027 | 20 Uhr
 >
 > Veranstaltet von Manfred Länger
 
