@@ -31,9 +31,6 @@ draft = false
 
 ### Der Falter-Reporter Lukas Matzinger und die Fotografin Olivia Wimmer über eine Reise in einem 40 Jahre alten VW-Bus von Wien nach China und zurück
 
-![Babusar Pass](/img/events/2027/2027-01-30_Babusar_Passc_Olivia Wimmer.jpg)
-Babusar Pass © Olivia Wimmer
-
 Jetzt gehen Lukas Matzinger und Olivia Wimmer mit ihrem "Diavortrag 2.0" auf Roadshow.
 Ein Abend nach und mit dem Reiseroman *»Ohne Kalaschnikow schlaf ich schlecht«*, zwei Stunden Lesen und Erzählen, Fotos zeigen, Fragen beantworten und Bücher signieren.
 
