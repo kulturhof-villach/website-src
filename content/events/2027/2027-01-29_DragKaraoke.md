@@ -28,6 +28,7 @@ Am 29. Jänner 2027 mit dem Thema **Cher'ing Disco!**.
 Alle Infos über das Event und wie ihr mitmachen könnt auf Instagram **@drag.karaoke** oder per Mail **drag.karaoke.villach@gmail.com**
 
 ![Drag Karaoke](/img/events/2027/2027-01-29_DragKaraoke_c_RobinLGrechenig.jpg)
+© Robin L. Grechenig
 
 > Kulturhof:villach | Lederergasse 15
 >
