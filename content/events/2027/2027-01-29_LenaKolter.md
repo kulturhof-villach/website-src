@@ -48,6 +48,7 @@ polž vedno nosi svoj dom // zuhause ist kein ort je dvojezičen performans, ki 
 >
 > Fotos/slike: Aled Ordu
 
+[www.lenakolter.at/de/projects/polz-vedno-nosi-svoj-dom-zuhause-ist-kein-ort](https://www.lenakolter.at/de/projects/polz-vedno-nosi-svoj-dom-zuhause-ist-kein-ort/))
 
 ![Lena Kolter](/img/events/2027/2027-01-29_LenaKolter_hoch_c_AledOrdu.jpeg)
 Fotos © Aled Ordu
