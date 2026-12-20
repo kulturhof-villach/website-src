@@ -31,13 +31,13 @@ Alle Infos über das Event aund wie ihr mitmachen könnt auf Instagram: **@drag.
 
 > Kulturhof:villach | Lederergasse 15
 >
-> 29. Jänner | 20 Uhr
+> 29 Jänner | 20 Uhr
 >
 > Eintritt frei
 >
 > Veranstaltet von Drag Karaoke
 >
-> Kontakt: drag.karaoke.villach@gmail.com
+> Instagram: @drag.karaoke  Mail: drag.karaoke.villach@gmail.com
 
 
 ## QUEER PRISMA
