@@ -51,8 +51,9 @@ Während Phoebe Violet auf dem Album alle Instrumente selbst spielt, bringt die 
 >
 
 
-(www.phoebeviolet.com)[https://www.phoebeviolet.com/]
-(www.instagram.com/phoebeviolet.music)[https://www.instagram.com/phoebeviolet.music/]
+[www.phoebeviolet.com](https://www.phoebeviolet.com/)
+
+[www.instagram.com/phoebeviolet.music]((https://www.instagram.com/phoebeviolet.music/)
 
 
 ![Phoebe Violet](/img/events/2027/2027-03-06_PhoebeViolet_hoch_c_VictoriaNazarova.jpg)
